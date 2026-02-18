@@ -1,0 +1,45 @@
+body{
+    zoom: 120%;
+    background-image:url(ninja.png);
+    background-repeat:no-repeat;/*se vai ser repetir quando acabar*/
+    background-size: cover;
+
+}
+.container{
+    background-color: rgba(255, 255, 255, 0.836);
+    font-style: arial;
+    font-size: 25px;
+    color:black;
+    margin: 0 auto;/*0=cima e baixo, auto=direita e esqueda*/
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);/*como se fosse uma margem*/
+    width: 352px;/*vertical*/
+    height: 370px;/*horizontal*/
+    margin-top:12%;/*Espaço FORA do elemento*/
+    padding:10px;/*Espaço DENTRO do elemento*/
+    border-radius: 15px;/*mexer na borda do box shadow*/
+
+}
+label{
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+    
+}
+input[type="number"]{
+    display: block;
+    text-align: center;
+   margin: 0 auto   ;
+    width: 200px;
+
+}
+div{
+    padding: 10px;
+}
+p{
+    
+    text-align: center;
+}
+button {
+    display: block; /*Centralizar texto dentro do botão*/
+    margin: 0 auto; /*Centralizar o botão na tela- 0=margem cima e baixo auto=margem direita e esquerda*/
+}
